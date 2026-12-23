@@ -1,0 +1,672 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ポータルの自動スキャナーが収集・整形するタイトルタグ -->
+    <title>子ども家庭支援の心理学：第2回 育児ストレスの多層構造・産後うつ・公的支援の入口を考える（自習用テキスト）</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <!-- 数式レンダリング用 MathJax 設定 -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            chtml: {
+                matchFontHeight: false
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+    <style>
+        .highlight {
+            background: linear-gradient(transparent 60%, #fef08a 60%);
+            font-weight: 700;
+            color: #1e3a8a;
+        }
+        .text-justified {
+            text-align: justify;
+            text-justify: inter-character;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased leading-relaxed">
+
+    <!-- 講義ヘッダー -->
+    <header class="bg-gradient-to-r from-teal-900 to-slate-900 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div>
+                <p id="subject_label" class="text-xs font-bold text-teal-300 uppercase tracking-wider">子ども家庭支援の心理学</p>
+                <h1 id="lecture_title" class="text-sm sm:text-base font-bold text-white mt-0.5">第2回：育児ストレスの多層構造・産後うつ・公的支援の入口を考える</h1>
+            </div>
+            <a href="../index.html" class="text-xs bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap">講義ポータルへ戻る</a>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
+        
+        <!-- タイトルエリア -->
+        <div class="text-center mb-16">
+            <p class="text-teal-600 font-bold tracking-widest text-xs sm:text-sm uppercase mb-3">子ども家庭支援論 第2回 自習用テキスト（拡充版）</p>
+            <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-6">
+                育児ストレスの多層構造<br class="hidden sm:inline">
+                <span class="text-xl sm:text-2xl text-slate-600 font-normal block mt-2">―産後うつ・公的支援の入口を考える―</span>
+            </h1>
+            <div class="w-16 h-1 bg-teal-600 mx-auto rounded"></div>
+        </div>
+
+        <!-- はじめに：第1回からのつながりと第2回の視点 -->
+        <div class="mb-14 rounded-2xl overflow-hidden shadow-lg border border-slate-200 bg-white">
+            <div class="p-6 sm:p-8 bg-gradient-to-br from-teal-50 to-slate-50 text-justified space-y-3">
+                <p class="text-xs font-bold text-teal-800 tracking-wider uppercase">はじめに：第1回からのつながりと第2回の視点</p>
+                <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                    第1回では、若いお母さんなど特定の属性を持つ保護者に対して、支援者が無意識の決めつけ（偏見・スティグマ）を抱くことで保護者を傷つけ、相談の機会を奪ってしまう危険性を確認しました。また、ウィニコットの「ひとりの子ども、という概念はない」という視点を通して、子どもだけでなくその周囲の生活や環境全体を見ることの重要性を学びました。
+                </p>
+                <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                    第2回では、その視点をさらに一歩進め、「保護者のしんどさ（育児ストレスや産後うつ）はどこから来るのか」を科学的なモデルから捉え直します。育児の困難を「親本人の弱さ」「努力不足」「母性の欠如」といった個人の性格に還元せず、個人・関係性・環境（文脈）が重なり合う多層的な構造として理解し、支援機関や専門職が果たす役割を整理します。
+                </p>
+            </div>
+        </div>
+
+        <!-- 1. 導入：「しんどさ」を個人の弱さにしない視点 -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                1. 導入：「しんどさ」を個人の弱さにしない視点
+            </h2>
+
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-3">■ なぜ「私がダメな親だから」と追い詰められるのか</h3>
+            <p class="text-slate-700 leading-relaxed text-justified mb-4">
+                乳幼児期の子育ては、授乳や夜泣きによる慢性的な睡眠不足、予測できない行動への対応、社会との接点の減少などが重なる時期です。しかし現実には、「母親なら笑顔で育てて当たり前」「みんな同じように苦労しているのに、自分だけが耐えられない」といった社会的な規範や思い込みが、保護者に強い罪悪感を与えます。
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 text-xs sm:text-sm text-justified">
+                <div class="bg-teal-50 p-5 rounded-2xl border border-teal-200">
+                    <span class="inline-block bg-teal-700 text-white font-bold px-2.5 py-0.5 rounded text-xs mb-2">確認できる事実</span>
+                    <ul class="space-y-1 text-slate-800 list-disc list-inside">
+                        <li>睡眠が分断されている</li>
+                        <li>日中に大人と会話する時間がほとんどない</li>
+                        <li>頼れる家族が近くにいない</li>
+                    </ul>
+                </div>
+                <div class="bg-rose-50/70 p-5 rounded-2xl border border-rose-200">
+                    <span class="inline-block bg-rose-700 text-white font-bold px-2.5 py-0.5 rounded text-xs mb-2">誤った解釈</span>
+                    <ul class="space-y-1 text-slate-700 list-disc list-inside">
+                        <li>「自分の忍耐力が足りないから」</li>
+                        <li>「子どもへの愛情が足りないから」</li>
+                    </ul>
+                </div>
+            </div>
+
+            <p class="text-slate-700 leading-relaxed text-justified mb-8 bg-amber-50/70 border border-amber-200 p-5 rounded-xl text-sm sm:text-base">
+                支援の現場で大切なのは、保護者の表情や言葉を「性格の問題」として評価するのではなく、<strong class="highlight">どのような負荷が重なっているかという構造のサイン</strong>として読み取ることです。
+            </p>
+
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-3">■ 専門用語と具体例：育児ストレスとバーンアウト（燃え尽き）</h3>
+            <div class="space-y-4 text-xs sm:text-sm text-justified">
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs space-y-2">
+                    <p class="font-bold text-teal-950 text-sm sm:text-base">育児ストレス（parenting stress）</p>
+                    <p class="text-slate-700 leading-relaxed">
+                        子育てという役割に伴う負担や要求が、その時点で本人が持っている資源（体力・時間・知識・経済的余裕・周囲の助け）を上回ったときに生じる心理的・身体的反応のことです。
+                    </p>
+                    <p class="bg-slate-50 p-3 rounded-lg border border-slate-200 text-slate-700">
+                        <strong class="text-slate-900">具体例：</strong>仕事から帰宅して夕食を準備している最中に、下の子が発熱し、上の子が泣き叫んでいるのに、パートナーの帰宅が遅れて誰にも頼れない状況が何日も続くこと。
+                    </p>
+                </div>
+                <div class="bg-white p-5 rounded-2xl border border-slate-200 shadow-xs space-y-2">
+                    <p class="font-bold text-rose-950 text-sm sm:text-base">ペアレンタル・バーンアウト（育児の燃え尽き）</p>
+                    <p class="text-slate-700 leading-relaxed">
+                        慢性的な育児ストレスが解消されないまま長期間続くことで、極度の疲労感、子どもに対する感情的な距離感（「もう関わりたくない」という感覚）、親としての自己効力感の低下が生じる状態です。
+                    </p>
+                    <p class="bg-rose-50/60 p-3 rounded-lg border border-rose-200 text-slate-700">
+                        <strong class="text-rose-950">具体例：</strong>以前は楽しめていた絵本の読み聞かせや公園遊びが義務感だけになり、子どものちょっとした呼びかけにも強いイライラや無気力感を覚えてしまうケース。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. 育児ストレスを「多層モデル」で捉える -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                2. 育児ストレスを「多層モデル」で捉える
+            </h2>
+            <p class="text-slate-700 leading-relaxed text-justified mb-6 text-sm sm:text-base">
+                第2回の中核となるのが、育児ストレスを単一の原因ではなく複数の層の相互作用として見る枠組みです。
+            </p>
+
+            <!-- 佐藤ら（1994） -->
+            <div class="bg-white border-2 border-teal-100 rounded-2xl p-6 shadow-sm mb-8 space-y-4 text-xs sm:text-sm text-justified">
+                <h3 class="font-bold text-teal-950 text-sm sm:text-base border-b border-slate-100 pb-2">📊 佐藤ら（1994）の研究と育児関連ストレスの視点</h3>
+                <p class="text-slate-700 leading-relaxed">
+                    佐藤達哉・菅原ますみ・戸田まり・島悟・北村俊則ら（1994）の研究は、日本の乳幼児を持つ母親の育児関連ストレスを実証的に検討した先駆的な業績の一つです。
+                </p>
+                <div class="space-y-2.5 pt-2 border-t border-slate-100">
+                    <p class="text-slate-700 leading-relaxed">
+                        <strong class="text-teal-900">研究背景と意義：</strong>発達心理学・精神保健学・社会心理学の分野で、育児ストレスを「個人の性格」だけでなく、子どもの気質、夫・パートナーからのサポート、ソーシャルサポート、生活上の出来事などの関係性から捉える視点が広がる土台をつくりました。
+                    </p>
+                    <p class="bg-teal-50/70 p-3.5 rounded-xl border border-teal-200 text-slate-800 leading-relaxed">
+                        <strong class="text-teal-950">現場での具体例：</strong>同じように夜泣きが激しい子どもを育てていても、日中に話を聴いてくれる人や短時間でも代わってくれる人がいる家庭と、完全に一人で抱え込んでいる家庭とでは、保護者の抑うつリスクやストレス反応は大きく異なります。
+                    </p>
+                </div>
+            </div>
+
+            <!-- d'Orsi et al.（2026） -->
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-3">■ d'Orsi et al.（2026）の多層的な親ストレスモデル</h3>
+            <p class="text-slate-700 leading-relaxed text-justified mb-5 text-sm sm:text-base">
+                講義で参照した <strong class="highlight">d'Orsi et al.（2026）</strong> の枠組みでは、親のストレスを以下の3つのレベルが絡み合うものとして整理しています。
+            </p>
+
+            <div class="space-y-4 mb-6 text-xs sm:text-sm text-justified">
+                <div class="bg-white p-5 rounded-2xl border-l-4 border-teal-600 border border-slate-200 shadow-xs space-y-2">
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-teal-700 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">1</span>
+                        <h4 class="font-bold text-teal-950 text-sm sm:text-base">個人レベル（Personal）</h4>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        睡眠・疲労などの身体状態、気質、これまでの生育歴、自己効力感、対処スキル（コーピング）。
+                    </p>
+                    <p class="bg-slate-50 p-3 rounded-lg border border-slate-200 text-slate-700">
+                        <strong class="text-slate-900">具体例：</strong>慢性的な寝不足や産後の体調不良が続いており、普段なら受け流せる子どものぐずりにも過剰に反応してしまう。
+                    </p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border-l-4 border-indigo-600 border border-slate-200 shadow-xs space-y-2">
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-indigo-700 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">2</span>
+                        <h4 class="font-bold text-indigo-950 text-sm sm:text-base">関係性レベル（Relational）</h4>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        パートナーとの協力関係や家事・育児の分担、親族からの支援、子どもの気質や発達上の特性、親子間のやり取り。
+                    </p>
+                    <p class="bg-indigo-50/50 p-3 rounded-lg border border-indigo-200 text-slate-700">
+                        <strong class="text-indigo-950">具体例：</strong>パートナーから「昼間は家にいるのだから家事も育児もできるはず」と言われ、労力や困難さを共有できず心理的な孤立感が深まる。
+                    </p>
+                </div>
+
+                <div class="bg-white p-5 rounded-2xl border-l-4 border-amber-500 border border-slate-200 shadow-xs space-y-2">
+                    <div class="flex items-center space-x-2">
+                        <span class="bg-amber-600 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs">3</span>
+                        <h4 class="font-bold text-amber-950 text-sm sm:text-base">文脈・環境レベル（Contextual）</h4>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        住環境、経済状況、雇用形態や労働時間、保育所・一時預かりなどの地域資源へのアクセス、地域社会のまなざし。
+                    </p>
+                    <p class="bg-amber-50/60 p-3 rounded-lg border border-amber-200 text-slate-700">
+                        <strong class="text-amber-950">具体例：</strong>近くに頼れる実家がなく、一時預かりも予約が取れないため、自分が体調を崩しても病院にすら行けない。
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 text-slate-100 p-5 sm:p-6 rounded-2xl shadow-md text-xs sm:text-sm text-justified">
+                <p class="text-amber-300 font-bold mb-1.5">💡 多層で見ることの意味</p>
+                <p class="text-slate-200 leading-relaxed">
+                    このように多層で見ると、「個人の頑張り（根性論）」だけでは解決しない課題が明確になり、どの層にどのような支援を入れるべきか（休養の確保か、パートナー支援か、経済・保育サービスの接続か）が見えてきます。
+                </p>
+            </div>
+        </section>
+
+        <!-- 3. 産後うつと「早期の気づき・つなぎ」 -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                3. 産後うつと「早期の気づき・つなぎ」
+            </h2>
+
+            <h3 class="text-base sm:text-lg font-bold text-slate-900 mb-3">■ マタニティ・ブルーズと産後うつの違い</h3>
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 text-xs sm:text-sm text-justified">
+                <div class="bg-sky-50/70 p-5 rounded-2xl border border-sky-200 space-y-2">
+                    <span class="inline-block bg-sky-700 text-white font-bold px-2.5 py-0.5 rounded text-xs">一過性の状態</span>
+                    <h4 class="font-bold text-sky-950 text-sm sm:text-base">マタニティ・ブルーズ</h4>
+                    <p class="text-slate-700 leading-relaxed">
+                        出産後数日以内に始まり、急激なホルモンバランスの変化や疲労を背景に、涙もろさ・不安・気分の落ち込みが生じる一過性の状態です。通常は数日から1〜2週間程度で自然に落ち着いていくことが多いとされます。
+                    </p>
+                </div>
+                <div class="bg-rose-50/70 p-5 rounded-2xl border border-rose-200 space-y-2">
+                    <span class="inline-block bg-rose-700 text-white font-bold px-2.5 py-0.5 rounded text-xs">専門的支援が必要</span>
+                    <h4 class="font-bold text-rose-950 text-sm sm:text-base">産後うつ</h4>
+                    <p class="text-slate-700 leading-relaxed">
+                        出産後数週間から数か月（ときに1年以内）にかけて出現・持続する抑うつ状態で、強い気分の落ち込み、興味や喜びの喪失、不眠・過眠、食欲変化、強い自責感（「私がいない方がいい」といった思考）などが続きます。本人の気合や時間の経過だけで自然に治るものではなく、医療や専門的支援への接続が重要です。
+                    </p>
+                </div>
+            </div>
+
+            <!-- EPDS -->
+            <div class="bg-white border border-indigo-200 rounded-2xl p-6 shadow-sm space-y-3 text-xs sm:text-sm text-justified">
+                <div class="border-b border-indigo-100 pb-2">
+                    <span class="inline-block bg-indigo-100 text-indigo-800 text-[11px] font-bold px-2 py-0.5 rounded mb-1">専門用語と具体例</span>
+                    <h3 class="font-bold text-indigo-950 text-sm sm:text-base">EPDS（エジンバラ産後うつ病質問票）</h3>
+                </div>
+                <p class="text-slate-700 leading-relaxed">
+                    産後の母親の抑うつ傾向をスクリーニング（早期発見）するために、世界中の母子保健の現場で使われている<strong>10項目の自己記入式質問票</strong>です。
+                </p>
+                <p class="bg-indigo-50/70 p-3.5 rounded-xl border border-indigo-200 text-slate-800 leading-relaxed">
+                    <strong class="text-indigo-950">具体例：</strong>1か月健診や自治体の新生児訪問でEPDSを実施し、点数が高い場合や「自分を傷つけたい」といった項目にチェックがある場合に、保健師が継続的な訪問や医療機関の受診へつなぐ入口として活用されます。
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. 日本の主な公的支援機関・相談窓口と「専門職の姿勢」 -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                4. 日本の主な公的支援機関・相談窓口と「専門職の姿勢」
+            </h2>
+            <p class="text-slate-700 leading-relaxed text-justified mb-6 text-sm sm:text-base">
+                保護者のしんどさを個人や1つの保育所だけで抱え込まないために、地域には重層的な支援ネットワークが設けられています。
+            </p>
+
+            <!-- 支援機関一覧テーブル -->
+            <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden mb-8">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs sm:text-sm border-collapse text-justified">
+                        <thead>
+                            <tr class="bg-teal-900 text-white">
+                                <th class="p-3.5 text-left w-1/4">機関・制度</th>
+                                <th class="p-3.5 text-left w-2/5">主な役割・特徴</th>
+                                <th class="p-3.5 text-left">現場での活用例</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-slate-700">
+                            <tr class="bg-teal-50/40">
+                                <td class="p-3.5 font-bold text-teal-950 align-top">こども家庭センター</td>
+                                <td class="p-3.5 align-top leading-relaxed">2024年4月の改正児童福祉法施行に伴い、すべての市区町村に設置が進められた中核拠点。従来の「子育て世代包括支援センター（母子保健）」と「子ども家庭総合支援拠点（児童福祉）」の機能を統合。</td>
+                                <td class="p-3.5 align-top leading-relaxed">妊娠期からの切れ目ない相談、育児不安から虐待リスクまで幅広いケースの総合窓口・調整役。</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3.5 font-bold text-slate-900 align-top">地域子育て支援センター</td>
+                                <td class="p-3.5 align-top leading-relaxed">乳幼児と保護者が気軽に集い、交流や育児相談ができる地域拠点（広場型など）。</td>
+                                <td class="p-3.5 align-top leading-relaxed">家庭内での孤立を防ぐ、他の保護者と緩やかにつながる、スタッフに雑談ベースで悩みを話す。</td>
+                            </tr>
+                            <tr class="bg-slate-50/70">
+                                <td class="p-3.5 font-bold text-slate-900 align-top">一時預かり・訪問支援</td>
+                                <td class="p-3.5 align-top leading-relaxed">保護者の通院・リフレッシュ・就労等を支える一時預かりや、家庭を訪問して家事・育児を手伝うホームスタート／養育支援訪問など。</td>
+                                <td class="p-3.5 align-top leading-relaxed">睡眠や休養の確保、物理的な負担軽減（「少し休める時間」を作る）。</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3.5 font-bold text-slate-900 align-top">保健師・助産師・医療機関</td>
+                                <td class="p-3.5 align-top leading-relaxed">産後の体調管理、授乳・発達の相談、EPDS等によるスクリーニング、産後うつ等の診断・治療。</td>
+                                <td class="p-3.5 align-top leading-relaxed">身体的な不調や気分の落ち込みが続く際に、医療・専門的ケアへつなぐ。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 専門職に求められるスタンス -->
+            <div class="bg-gradient-to-br from-teal-900 to-slate-900 text-white p-6 sm:p-8 rounded-2xl shadow-md space-y-4 text-justified">
+                <p class="text-xs font-bold text-teal-300 uppercase tracking-widest border-b border-teal-800 pb-2">専門職に求められるスタンス</p>
+                <p class="text-sm sm:text-base text-slate-200 leading-relaxed">
+                    第2回のまとめとして確認した通り、支援者（保育者など）の役割は「保護者の問題をすべて自分で解決すること」ではなく、<strong class="text-amber-300">「安心して話せる関係をつくり、必要な専門機関へ適切につなぐこと」</strong>です。
+                </p>
+                <ul class="space-y-2.5 text-xs sm:text-sm text-slate-100 bg-white/10 p-4 rounded-xl border border-teal-400/30">
+                    <li class="flex items-start space-x-2">
+                        <span class="text-amber-300 font-bold shrink-0">•</span>
+                        <span>指導や説教をするのではなく、まずは「毎日大変でしたね」と負担を言葉にして受け止める。</span>
+                    </li>
+                    <li class="flex items-start space-x-2">
+                        <span class="text-amber-300 font-bold shrink-0">•</span>
+                        <span>1人で抱え込まず、園長・主任・保健師・こども家庭センターなどチームで情報共有・連携する（守秘義務と保護者の納得感・信頼関係のバランスに配慮しながら進める）。</span>
+                    </li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- 5. 近年の関連する社会現象（2020年代の文脈） -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                5. 近年の関連する社会現象（2020年代の文脈）
+            </h2>
+
+            <div class="space-y-3 text-xs sm:text-sm text-justified">
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-xs flex items-start space-x-3">
+                    <span class="bg-teal-700 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs mt-0.5">1</span>
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-1">「孤育て（こそだて）」と核家族化・共働きの常態化</h3>
+                        <p class="text-slate-700 leading-relaxed">
+                            祖父母など親族の日常的なサポートが得にくい世帯が増え、仕事と家事・育児の二重負担が特定の保護者（特に母親）に集中しやすい構造が続いています。
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-xs flex items-start space-x-3">
+                    <span class="bg-teal-700 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs mt-0.5">2</span>
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-1">SNSによる「理想の親像」との比較圧力</h3>
+                        <p class="text-slate-700 leading-relaxed">
+                            丁寧な離乳食や整った部屋、笑顔の家族写真などが日々流れてくることで、「できていない自分」を過剰に責めてしまう現象が指摘されています。
+                        </p>
+                    </div>
+                </div>
+                <div class="bg-white p-5 rounded-xl border border-slate-200 shadow-xs flex items-start space-x-3">
+                    <span class="bg-teal-700 text-white font-bold w-6 h-6 rounded-full flex items-center justify-center shrink-0 text-xs mt-0.5">3</span>
+                    <div>
+                        <h3 class="font-bold text-slate-900 mb-1">「産後ケア事業」の拡充と情報アクセスの課題</h3>
+                        <p class="text-slate-700 leading-relaxed">
+                            宿泊型・デイサービス型・アウトリーチ型の産後ケア事業が自治体で広がりつつある一方、「いつ・誰が・どうやって使えるのか分からない」「利用することに後ろめたさを感じる」といった心理的・情報的ハードルの解消が課題となっています。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-200 my-12">
+
+        <!-- 確認問題 ＆ 出席・提出フォーム -->
+        <section class="bg-white border border-slate-200 rounded-2xl shadow-md p-6 sm:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center">
+                <span class="bg-teal-600 text-white text-xs px-2.5 py-1 rounded-md mr-3">課題提出</span>
+                💡 確認問題（全5問） ＆ 出席・提出フォーム
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 mb-6">
+                テキストの内容が理解できているか、次の4択問題で確かめてみましょう。
+            </p>
+
+            <form id="lecture_form" onsubmit="submitForm(event)" class="space-y-6">
+                
+                <!-- 第1問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第1問：育児ストレスの多層的な捉え方
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        d'Orsi et al.（2026）や佐藤ら（1994）の視点から、育児ストレスの原因として最も適切なものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q1" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① 母親の性格の弱さや、子どもへの愛情不足が唯一の原因である。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q1" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 睡眠・疲労などの「個人」、パートナーの協力や子どもの気質などの「関係性」、経済・地域資源などの「文脈・環境」が複雑に絡み合って生じる。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q1" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 子どもが1歳を過ぎれば、環境にかかわらず育児ストレスは必ずゼロになる。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q1" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ 経済的に余裕がある家庭では、育児ストレスや孤立は一切起こらない。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 第2問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第2問：マタニティ・ブルーズと産後うつ
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        産後のメンタルヘルスに関する説明として、最も適切なものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q2" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① マタニティ・ブルーズは出産後半年ごろから始まり、数年間は自然には治らない。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q2" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 産後うつは「気合」や「愛情」が足りないためであり、医療機関に相談すべきではない。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q2" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 産後うつは持続的な気分の落ち込みや強い自責感などを伴う状態であり、EPDS等のスクリーニングや専門的支援への早期接続が重要である。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q2" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ EPDSは子どもの知能指数を測定するための検査である。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 第3問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第3問：こども家庭センターの役割
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        2024年4月施行の改正児童福祉法に基づき、市区町村で設置が進められている「こども家庭センター」の説明として正しいものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q3" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① 産後の母親の相談だけを受け付け、児童福祉や虐待予防には関わらない施設である。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q3" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 従来の「母子保健」機能と「児童福祉」機能を統合し、妊娠期から子育て期まで切れ目ない相談・支援調整を行う中核拠点である。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q3" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 幼稚園教諭の免許を持つ人だけが利用できる研修施設である。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q3" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ 民間企業が営利目的で運営するベビーシッター紹介会社のことである。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 第4問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第4問：ペアレンタル・バーンアウト（育児の燃え尽き）
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        ペアレンタル・バーンアウトに関する説明として、適切でないものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q4" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① 慢性的な育児ストレスが解消されないまま続くことで生じやすい。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q4" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 極度の疲労感や、子どもに対する感情的な距離感、親としての自己効力感の低下などが特徴とされる。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q4" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 休養や周囲からのサポート、専門機関の活用など、負荷を下げ資源を補う視点が重要である。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q4" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ 一度バーンアウトを経験した親は、二度と子どもと良好な関係を築くことができない。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 第5問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第5問：専門職（保育者）のスタンス
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        強い疲労や落ち込みを見せる保護者に対する保育者の関わり方として、最も適切なものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q5" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① 保育者が個人ですべての悩みを解決しようと抱え込み、外部機関には一切相談しない。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q5" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 「みんな大変なのだから我慢すべきだ」と励まして、本人の努力を促す。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q5" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 評価や説教をせず負担を受け止め、必要に応じて園内のチームや保健師・こども家庭センター等へつなぐ。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q5" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ 連絡帳や送迎時の表情から「問題のある親」と早期に決めつけ、他の保護者に共有する。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 学籍番号 & 氏名入力 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="student_id" class="block text-sm font-bold text-slate-700 mb-2">学籍番号</label>
+                        <input type="text" id="student_id" required placeholder="例: 13（半角数字）" 
+                               class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none text-slate-800">
+                    </div>
+                    <div>
+                        <label for="student_name" class="block text-sm font-bold text-slate-700 mb-2">氏 名</label>
+                        <input type="text" id="student_name" required placeholder="例: 四国 太郎" 
+                               class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none text-slate-800">
+                    </div>
+                </div>
+
+                <!-- 質問・感想 -->
+                <div>
+                    <label for="student_feedback" class="block text-sm font-bold text-slate-700 mb-2">本日の講義の感想・育児ストレスや公的支援についての考察（任意）</label>
+                    <textarea id="student_feedback" rows="4" placeholder="今回の内容（育児ストレスとペアレンタル・バーンアウト、多層モデル、マタニティ・ブルーズと産後うつ、EPDS、こども家庭センター、専門職のつなぎ役割など）について、学んだことや感想を自由に入力してください。"
+                              class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none text-slate-800 text-sm sm:text-base"></textarea>
+                </div>
+
+                <!-- 送信ボタン -->
+                <div class="pt-2">
+                    <button type="submit" id="submit_btn" 
+                            class="w-full sm:w-auto bg-teal-700 hover:bg-teal-800 text-white font-bold px-8 py-3 rounded-xl transition-all shadow-md hover:shadow-lg cursor-pointer text-sm sm:text-base">
+                        すべての内容を理解し、芝崎先生へ送信する
+                    </button>
+                </div>
+            </form>
+
+            <!-- 送信後に表示される正誤・解説フィードバック -->
+            <div id="quiz_result" class="hidden mt-8 pt-6 border-t border-slate-200 space-y-4"></div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-slate-900 text-slate-400 text-center py-8 text-xs border-t border-slate-800 mt-20">
+        <p>&copy; 2026 四国大学 子ども家庭支援の心理学 講義ポータル All Rights Reserved.</p>
+    </footer>
+
+    <!-- Formspree 送信ロジック（全5問自動採点・送信後解説表示対応） -->
+    <script>
+        function submitForm(event) {
+            event.preventDefault();
+
+            const studentId = document.getElementById("student_id").value.trim();
+            const studentName = document.getElementById("student_name").value.trim();
+            const feedback = document.getElementById("student_feedback").value.trim() || "特になし";
+            const btn = document.getElementById("submit_btn");
+
+            const circled = { "1": "①", "2": "②", "3": "③", "4": "④" };
+
+            // 正解キー・解説定義（全5問：② → ③ → ② → ④ → ③）
+            const quizMeta = {
+                q1: {
+                    correct: "2",
+                    explanation: "育児ストレスは個人の道徳や性格ではなく、個人・関係性・環境（文脈）の多層的な相互作用として捉えることで、適切な支援策が見えてきます。"
+                },
+                q2: {
+                    correct: "3",
+                    explanation: "マタニティ・ブルーズは通常一過性ですが、産後うつは持続的であり専門的ケアへの早期接続が必要です。EPDS（エジンバラ産後うつ病質問票）はそのスクリーニングに活用されます。"
+                },
+                q3: {
+                    correct: "2",
+                    explanation: "こども家庭センターは母子保健と児童福祉を一体的に担う市区町村の中核拠点であり、すべての妊産婦・子育て世帯・子どもを対象に切れ目ない支援を行います。"
+                },
+                q4: {
+                    correct: "4",
+                    explanation: "適切な休養や環境調整、周囲・専門職の支援によって負担を軽減し、関係や自己効力感を回復していくことができます。"
+                },
+                q5: {
+                    correct: "3",
+                    explanation: "保育者はすべてを1人で背負うのではなく、安心できる関係をつくりながら地域・専門機関と連携する「つなぎ手」としての役割が重要です。"
+                }
+            };
+
+            const totalQuestions = 5;
+            let scoreCount = 0;
+            const answers = {};
+            const resultItems = [];
+
+            for (let i = 1; i <= totalQuestions; i++) {
+                const key = `q${i}`;
+                const selected = document.querySelector(`input[name="${key}"]:checked`);
+                const val = selected ? selected.value : "";
+                const isCorrect = val === quizMeta[key].correct;
+                answers[`問${i}解答`] = circled[val] || val;
+                if (isCorrect) scoreCount++;
+
+                resultItems.push({
+                    num: i,
+                    val: circled[val] || val,
+                    correct: circled[quizMeta[key].correct],
+                    isCorrect,
+                    explanation: quizMeta[key].explanation
+                });
+            }
+
+            const scoreRate = Math.floor((scoreCount / totalQuestions) * 100) + "%";
+            const subjectLabel = document.getElementById("subject_label").innerText;
+            const lectureTitle = document.title;
+
+            const payloadData = {
+                "科目区分": subjectLabel,
+                "講義回": lectureTitle,
+                "学籍番号": studentId,
+                "氏名": studentName,
+                "クイズ得点率": scoreRate,
+                ...answers,
+                "学生からの質問・感想": feedback
+            };
+
+            const FORMSPREE_ID = "xjgqbqnl"; 
+
+            btn.disabled = true;
+            btn.innerText = "送信中...";
+
+            fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+                method: "POST",
+                headers: {
+                    "Accept": "application/json",
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(payloadData)
+            })
+            .then(response => {
+                if (response.ok) {
+                    alert(`正常に記録されました（学籍番号: ${studentId}、正解数: ${scoreCount}/${totalQuestions}問、得点率: ${scoreRate}）。第2回受講完了として受領しました。`);
+                    btn.innerText = "送信完了";
+
+                    const resultBox = document.getElementById("quiz_result");
+                    resultBox.innerHTML = `
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900">採点結果と解説（${scoreCount} / ${totalQuestions}問正解・${scoreRate}）</h3>
+                        <div class="space-y-3 text-xs sm:text-sm text-justified">
+                            ${resultItems.map(item => `
+                                <div class="p-4 rounded-xl border ${item.isCorrect ? 'bg-teal-50 border-teal-200' : 'bg-rose-50 border-rose-200'}">
+                                    <p class="font-bold ${item.isCorrect ? 'text-teal-900' : 'text-rose-900'} mb-1">
+                                        第${item.num}問：${item.isCorrect ? '正解！' : `不正解（あなたの解答: ${item.val} ／ 正解: ${item.correct}）`}
+                                    </p>
+                                    <p class="text-slate-700 leading-relaxed">${item.explanation}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    `;
+                    resultBox.classList.remove("hidden");
+                } else {
+                    throw new Error("APIエラー");
+                }
+            })
+            .catch(error => {
+                console.error("Submission Error:", error);
+                alert("送信に失敗しました。時間をおいて再度送信ボタンを押してください。");
+                btn.disabled = false;
+                btn.innerText = "すべての内容を理解し、芝崎先生へ送信する";
+            });
+        }
+    </script>
+</body>
+</html>
