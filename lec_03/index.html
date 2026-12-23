@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- ポータルの自動スキャナーが収集・整形するタイトルタグ -->
+    <title>子ども家庭支援の心理学：第3回 ラベル付けと「支援は不要」という言説を検証する ―法制度・因果関係・人間の尊厳―（自習用テキスト）</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    
+    <!-- 数式レンダリング用 MathJax 設定 -->
+    <script>
+        window.MathJax = {
+            tex: {
+                inlineMath: [['$', '$'], ['\\(', '\\)']],
+                displayMath: [['$$', '$$'], ['\\[', '\\]']],
+                processEscapes: true
+            },
+            options: {
+                ignoreHtmlClass: 'tex2jax_ignore',
+                processHtmlClass: 'tex2jax_process'
+            },
+            chtml: {
+                matchFontHeight: false
+            }
+        };
+    </script>
+    <script id="MathJax-script" async src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml.js"></script>
+
+    <style>
+        .highlight {
+            background: linear-gradient(transparent 60%, #fef08a 60%);
+            font-weight: 700;
+            color: #1e3a8a;
+        }
+        .text-justified {
+            text-align: justify;
+            text-justify: inter-character;
+        }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-800 font-sans antialiased leading-relaxed">
+
+    <!-- 講義ヘッダー -->
+    <header class="bg-gradient-to-r from-teal-900 to-slate-900 text-white shadow-md sticky top-0 z-50">
+        <div class="max-w-4xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div>
+                <p id="subject_label" class="text-xs font-bold text-teal-300 uppercase tracking-wider">子ども家庭支援の心理学</p>
+                <h1 id="lecture_title" class="text-sm sm:text-base font-bold text-white mt-0.5">第3回：ラベル付けと「支援は不要」という言説を検証する ―法制度・因果関係・人間の尊厳―</h1>
+            </div>
+            <a href="../index.html" class="text-xs bg-white/10 hover:bg-white/20 px-3 py-1.5 rounded-lg transition-colors whitespace-nowrap">講義ポータルへ戻る</a>
+        </div>
+    </header>
+
+    <!-- メインコンテンツ -->
+    <main class="max-w-3xl mx-auto px-4 sm:px-6 py-12">
+        
+        <!-- タイトルエリア -->
+        <div class="text-center mb-16">
+            <p class="text-teal-600 font-bold tracking-widest text-xs sm:text-sm uppercase mb-3">子ども家庭支援論 第3回 自習用テキスト</p>
+            <h1 class="text-2xl sm:text-4xl font-extrabold text-slate-900 tracking-tight leading-tight mb-6">
+                ラベル付けと「支援は不要」という言説を検証する<br class="hidden sm:inline">
+                <span class="text-xl sm:text-2xl text-slate-600 font-normal block mt-2">―法制度・因果関係・人間の尊厳―</span>
+            </h1>
+            <div class="w-16 h-1 bg-teal-600 mx-auto rounded"></div>
+        </div>
+
+        <!-- はじめに：これまでの回からのつながり -->
+        <div class="mb-14 rounded-2xl overflow-hidden shadow-lg border border-slate-200 bg-white">
+            <div class="p-6 sm:p-8 bg-gradient-to-br from-teal-50 to-slate-50 text-justified space-y-3">
+                <p class="text-xs font-bold text-teal-800 tracking-wider uppercase">はじめに：これまでの回からのつながり</p>
+                <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                    第1回では、若いお母さんに対する無意識の決めつけ（偏見・スティグマ）が相談の機会を奪うことを確認しました。第2回では、育児ストレスや産後うつを「個人の弱さ」ではなく多層的な構造として捉えました。第3回では、「ひとり親は自分の都合でなったのだから支援は間違い」という主張を、データと国際比較から検証しました。
+                </p>
+                <p class="text-slate-700 text-sm sm:text-base leading-relaxed">
+                    第4回では、これらの視点を統合し、「特性や困難を持つ子ども・保護者へのラベル付け」と「支援はいらない」という言説を、心理学の知見・因果関係・日本の憲法や法律・人間の尊厳という4つの角度から掘り下げます。
+                </p>
+            </div>
+        </div>
+
+        <!-- 1. 歴史から現在へ：「冷蔵庫マザー」と似たラベル付け -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                1. 歴史から現在へ：「冷蔵庫マザー」と似たラベル付け
+            </h2>
+            <p class="text-slate-700 leading-relaxed text-justified mb-4 text-sm sm:text-base">
+                かつて、自閉症の原因を「母親の冷たい養育態度」とみなす<strong class="highlight">「冷蔵庫マザー（refrigerator mother）」</strong>という誤った説が広まり、多くの保護者が根拠のない自責と社会的偏見に苦しめられました。
+            </p>
+            <p class="text-slate-700 leading-relaxed text-justified mb-6 text-sm sm:text-base">
+                しかし、「困難や特性の原因を親や本人の性格・道徳に押し込める構造」は、過去のものとは言い切れません。現在も形を変えて、次のような言説が見られます。
+            </p>
+
+            <div class="space-y-4 text-xs sm:text-sm text-justified">
+                <div class="bg-white p-5 sm:p-6 rounded-2xl border border-slate-200 shadow-xs space-y-3">
+                    <div class="flex items-center space-x-2 border-b border-slate-100 pb-2">
+                        <span class="bg-teal-700 text-white font-bold px-2.5 py-0.5 rounded text-xs">①</span>
+                        <h3 class="font-bold text-teal-950 text-sm sm:text-base">「毒親」言説・養育原因論（過剰な親責任化）</h3>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        <strong class="text-slate-900">概要：</strong>子どもの不登校、情緒の不安定さ、対人関係でのつまずき、さらには発達特性の表出までを、「親の関わり方が悪い」「毒親だから」と単線的に結びつける語り方です。
+                    </p>
+                    <p class="text-slate-700 leading-relaxed">
+                        <strong class="text-slate-900">「冷蔵庫マザー」との共通点：</strong>本来は神経発達、気質、学校環境、友人関係、経済・生活ストレス、支援不足などが複雑に重なり合う現象を、「親の人格欠陥」という一つの物語に回収してしまいます。
+                    </p>
+                    <p class="bg-slate-50 p-3.5 rounded-xl border border-slate-200 text-slate-700 leading-relaxed">
+                        <strong class="text-slate-900">具体例：</strong>教室で感覚過敏や不安から集団に入りにくい子どもに対し、「家庭で甘やかしているからでは」と周囲が即断してしまう場面。
+                    </p>
+                </div>
+
+                <div class="bg-white p-5 sm:p-6 rounded-2xl border border-rose-200 shadow-xs space-y-3">
+                    <div class="flex items-center space-x-2 border-b border-rose-100 pb-2">
+                        <span class="bg-rose-700 text-white font-bold px-2.5 py-0.5 rounded text-xs">②</span>
+                        <h3 class="font-bold text-rose-950 text-sm sm:text-base">「ポンコツ」「お笑いキャラ」などの能力・役割ラベル付け</h3>
+                    </div>
+                    <p class="text-slate-700 leading-relaxed">
+                        <strong class="text-slate-900">概要：</strong>2026年12月に報じられた兵庫県宝塚市議（持田知恵氏・無所属）の発言のように、発達特性のある子どもや不登校の子どもに対して「支援はいらない」「ポンコツの子はポンコツとしてお笑いキャラとして生きていく道がある」と語る態度です。
+                    </p>
+                    <p class="bg-rose-50/60 p-3.5 rounded-xl border border-rose-200 text-slate-700 leading-relaxed">
+                        <strong class="text-rose-950">「冷蔵庫マザー」との共通点：</strong>支援の必要性を「甘やかし」や「多数派への負担」とみなし、本人の選択とは無関係に、周囲の都合でその子の価値や役割を固定してしまう点にあります。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <!-- 2. なぜそれらは「学術的・因果的」に間違っているのか -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                2. なぜそれらは「学術的・因果的」に間違っているのか
+            </h2>
+            <p class="text-slate-700 leading-relaxed text-justified mb-6 text-sm sm:text-base">
+                こうしたラベル付けや「支援は不要」という主張は、感情的に不快なだけでなく、科学的な考え方や因果推論の原則に照らしても誤りを含んでいます。
+            </p>
+
+            <div class="grid grid-cols-1 gap-6 text-xs sm:text-sm text-justified">
+                <!-- 学術的な誤り -->
+                <div class="bg-white border-2 border-teal-100 rounded-2xl p-6 shadow-sm space-y-4">
+                    <h3 class="font-bold text-teal-950 text-sm sm:text-base border-b border-slate-100 pb-2">🔬 学術的な誤り</h3>
+                    <div class="space-y-3">
+                        <div class="bg-teal-50/60 p-4 rounded-xl border border-teal-200">
+                            <strong class="text-teal-950 block mb-1">生物心理社会モデル・生態学的視点の欠如</strong>
+                            <p class="text-slate-700 leading-relaxed">
+                                子どもの発達や適応は、遺伝・神経基盤、気質、養育者の心身の余裕、園・学校の環境、地域資源、社会制度の相互作用で成り立ちます。「親＝原因／子＝結果」あるいは「できる子／できない子」という単純な二分法は、現代の発達心理学・特別支援教育の知見と整合しません。
+                            </p>
+                        </div>
+                        <div class="bg-teal-50/60 p-4 rounded-xl border border-teal-200">
+                            <strong class="text-teal-950 block mb-1">支援ニーズと人格価値の混同</strong>
+                            <p class="text-slate-700 leading-relaxed">
+                                「発達特性」「不登校」「困り感」は、環境調整や支援の必要性を示す概念であり、人の優劣や「ポンコツ」といった能力ラベルではありません。
+                            </p>
+                        </div>
+                        <div class="bg-teal-50/60 p-4 rounded-xl border border-teal-200">
+                            <strong class="text-teal-950 block mb-1">「発言の意図」と「言葉の社会的意味」の混同</strong>
+                            <p class="text-slate-700 leading-relaxed">
+                                発言者が「劣っているというニュアンスは含んでいない」「お笑いキャラとして居場所がある」と説明しても、言葉の意味は話し手の意図だけで決まりません。特に公職者や大人と子どものような力の非対称性がある関係では、その言葉は排除や自己否定として機能しやすくなります。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- 因果的な誤り -->
+                <div class="bg-white border-2 border-indigo-100 rounded-2xl p-6 shadow-sm space-y-4">
+                    <h3 class="font-bold text-indigo-950 text-sm sm:text-base border-b border-indigo-100 pb-2">🔁 因果的な誤り</h3>
+                    <div class="space-y-3">
+                        <div class="bg-indigo-50/60 p-4 rounded-xl border border-indigo-200">
+                            <strong class="text-indigo-950 block mb-1">逆因果・交絡の見落とし</strong>
+                            <p class="text-slate-700 leading-relaxed">
+                                保護者の疲弊や家庭内の緊張が見られたとしても、それは「子どもの特性の原因」ではなく、「適切な支援が届かないこと・孤立・制度的障壁の結果」として生じていることが少なくありません。
+                            </p>
+                        </div>
+                        <div class="bg-indigo-50/60 p-4 rounded-xl border border-indigo-200">
+                            <strong class="text-indigo-950 block mb-1">原因分析を飛ばした一律判断</strong>
+                            <p class="text-slate-700 leading-relaxed">
+                                宿泊体験学習や集団活動に参加しにくい理由（感覚過敏、疲労、不安、見通しの立ちにくさなど）を確かめずに、「多数派が参加できるから少数派に合わせる必要はない」と結論づけるのは、原因の検討を省略した短絡です。
+                            </p>
+                        </div>
+                        <div class="bg-indigo-50/60 p-4 rounded-xl border border-indigo-200">
+                            <strong class="text-indigo-950 block mb-1">介入効果の取り違え</strong>
+                            <p class="text-slate-700 leading-relaxed">
+                                支援や合理的配慮は「多数派の足を引っ張るコスト」ではなく、環境側の障壁を取り除く調整です。切り捨てはむしろ、不登校の長期化、自尊感情の低下、家族の孤立といった二次的な困難（<strong class="highlight">二次障害</strong>）を生みやすくなります。
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 3. 日本の憲法・法律から見た誤り -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                3. 日本の憲法・法律から見た誤り
+            </h2>
+            <p class="text-slate-700 leading-relaxed text-justified mb-6 text-sm sm:text-base">
+                発達特性のある子どもや不登校の子どもへの支援は、誰かの「善意」や「温情」で成り立つものではありません。国と地方公共団体が担う法制度上の責務であり、社会のインフラとして位置づけられています。
+            </p>
+
+            <!-- 法令一覧テーブル -->
+            <div class="bg-white border border-slate-200 rounded-2xl shadow-sm overflow-hidden mb-8">
+                <div class="overflow-x-auto">
+                    <table class="w-full text-xs sm:text-sm border-collapse text-justified">
+                        <thead>
+                            <tr class="bg-teal-900 text-white">
+                                <th class="p-3.5 text-left w-1/4">法令</th>
+                                <th class="p-3.5 text-left w-2/5">主な規定・ポイント</th>
+                                <th class="p-3.5 text-left">「支援はいらない」との衝突点</th>
+                            </tr>
+                        </thead>
+                        <tbody class="divide-y divide-slate-200 text-slate-700">
+                            <tr class="bg-teal-50/40">
+                                <td class="p-3.5 font-bold text-teal-950 align-top">日本国憲法</td>
+                                <td class="p-3.5 align-top leading-relaxed">個人の尊厳（第13条）、法の下の平等（第14条）、生存権（第25条）、教育を受ける権利（第26条）。</td>
+                                <td class="p-3.5 align-top leading-relaxed">特性や困難を理由に、学びや生活を支える公的枠組み自体を否定することは憲法の前提と緊張します。</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3.5 font-bold text-slate-900 align-top">発達障害者支援法</td>
+                                <td class="p-3.5 align-top leading-relaxed">国・地方公共団体の責務（第1条）、社会参加の機会確保と社会的障壁の除去（第2条の2）、発達支援・相談体制の整備（第3条）、教育的支援（第8条）。</td>
+                                <td class="p-3.5 align-top leading-relaxed">支援を「善意」や「個人努力」に押し戻すことはできず、自治体にも体制整備の責務があります。</td>
+                            </tr>
+                            <tr class="bg-slate-50/70">
+                                <td class="p-3.5 font-bold text-slate-900 align-top">障害者差別解消法</td>
+                                <td class="p-3.5 align-top leading-relaxed">行政機関等に対し、障害のある人から意思表明があった場合、過重な負担とならない範囲で合理的配慮を行う義務（第7条第2項）。</td>
+                                <td class="p-3.5 align-top leading-relaxed">「多数派を伸ばすために少数派への配慮は不要」とする考え方は、障壁を個別に検討する義務と矛盾します。</td>
+                            </tr>
+                            <tr>
+                                <td class="p-3.5 font-bold text-slate-900 align-top">教育機会確保法</td>
+                                <td class="p-3.5 align-top leading-relaxed">不登校児童生徒の状況に応じた支援（第3条）、地方公共団体の施策策定・実施責務（第5条）、学校以外の多様な学びや休養への配慮（第13条）。</td>
+                                <td class="p-3.5 align-top leading-relaxed">不登校の子どもに対しても、状況に応じた多様な学び・休養・支援を整える責務が定められています。</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+
+            <!-- 押さえておきたい区別 -->
+            <div class="bg-amber-50/80 border border-amber-200 rounded-2xl p-6 space-y-3 text-xs sm:text-sm text-justified">
+                <h3 class="font-bold text-amber-950 text-sm sm:text-base flex items-center">
+                    ⚖️ 押さえておきたい区別：法的義務と具体的な方法
+                </h3>
+                <p class="text-slate-800 leading-relaxed">
+                    講義で丁寧に分けたいのは、「合理的配慮や支援が法的義務であること」と「たとえば宿泊体験学習の期間を短縮するかどうか」は別の論点だという点です。すべての子どもにまったく同じ活動を一律に提供することが、常に適切な配慮とは限りません。大切なのは、それぞれの子どもにとって何が障壁になっているかを確かめ、可能な対応を個別に検討するプロセスを閉じないことです。
+                </p>
+                <p class="text-slate-700 leading-relaxed bg-white/80 p-4 rounded-xl border border-amber-200/70">
+                    また、市議会議員のような公職者は法律や条例に基づいて福祉・教育の施策を整える立場にあり、その発言は職員や学校現場、当事者家族に大きな影響を与えます。宝塚市議会で全会一致可決・施行された「議員から職員等へのハラスメントを防止する条例」の前文が示す通り、力の非対称性がある場での威圧的な言動は職務遂行を妨げ、現場の萎縮につながり得ます。
+                </p>
+            </div>
+        </section>
+
+        <!-- 4. 「お笑いキャラ」という役割の付与と尊厳 -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                4. 「お笑いキャラ」という役割の付与と尊厳
+            </h2>
+            <p class="text-slate-700 leading-relaxed text-justified mb-6 text-sm sm:text-base">
+                「お笑いキャラとして生きていく道がある」という言葉は、一見すると「不完全な人にも居場所がある」という擁護のように響くかもしれません。しかし、ここには尊厳に関わる重要な区別があります。
+            </p>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6 text-xs sm:text-sm text-justified">
+                <div class="bg-teal-50 p-5 rounded-2xl border border-teal-200 space-y-2">
+                    <span class="inline-block bg-teal-700 text-white font-bold px-2.5 py-0.5 rounded text-xs">本人の選択</span>
+                    <p class="text-slate-800 leading-relaxed">
+                        ある人が自分の特性をユーモアに変え、それを個性として生きていくことを自ら選ぶこと。
+                    </p>
+                </div>
+                <div class="bg-rose-50/70 p-5 rounded-2xl border border-rose-200 space-y-2">
+                    <span class="inline-block bg-rose-700 text-white font-bold px-2.5 py-0.5 rounded text-xs">周囲からの付与</span>
+                    <p class="text-slate-800 leading-relaxed">
+                        大人が先回りして「あなたはポンコツだからお笑いキャラで生きなさい」と役割を決めること。
+                    </p>
+                </div>
+            </div>
+
+            <div class="bg-slate-900 text-slate-100 p-6 rounded-2xl shadow-md text-sm sm:text-base text-justified">
+                <p class="text-amber-300 font-bold leading-relaxed mb-2">
+                    「その子らしく生きてよい」ということと、「その子の生き方を大人が決めてよい」ということは正反対です。
+                </p>
+                <p class="text-slate-300 text-xs sm:text-sm leading-relaxed">
+                    単一のラベルに人を閉じ込めることは、その人の背景や多様な可能性を見えなくします。
+                </p>
+            </div>
+        </section>
+
+        <!-- 5. まとめ：保育者としてあるべき5つの態度 -->
+        <section class="mb-16">
+            <h2 class="text-xl sm:text-2xl font-bold text-slate-900 border-l-4 border-teal-600 pl-4 mb-6">
+                5. まとめ：保育者としてあるべき5つの態度
+            </h2>
+
+            <div class="space-y-3 text-xs sm:text-sm text-justified">
+                <div class="bg-white p-4 sm:p-5 rounded-xl border border-teal-200 shadow-xs">
+                    <span class="inline-block bg-teal-700 text-white font-bold px-2 py-0.5 rounded text-xs mr-2">1</span>
+                    <strong class="text-slate-900 text-sm sm:text-base">「原因探し・犯人探し」をしない</strong>
+                    <p class="text-slate-700 mt-1.5 pl-7 leading-relaxed">
+                        困難の背景を「親の性格」「毒親」といったラベルに押し込めず、環境・関係・支援不足という構造から見ます。
+                    </p>
+                </div>
+                <div class="bg-white p-4 sm:p-5 rounded-xl border border-teal-200 shadow-xs">
+                    <span class="inline-block bg-teal-700 text-white font-bold px-2 py-0.5 rounded text-xs mr-2">2</span>
+                    <strong class="text-slate-900 text-sm sm:text-base">「生き方の先回り」をしない</strong>
+                    <p class="text-slate-700 mt-1.5 pl-7 leading-relaxed">
+                        子どもの特性や持ち味を尊重しても、「お笑いキャラ」「この子はこの程度」と大人が役割や限界を決めつけません。
+                    </p>
+                </div>
+                <div class="bg-white p-4 sm:p-5 rounded-xl border border-teal-200 shadow-xs">
+                    <span class="inline-block bg-teal-700 text-white font-bold px-2 py-0.5 rounded text-xs mr-2">3</span>
+                    <strong class="text-slate-900 text-sm sm:text-base">支援を「情け」ではなく「権利とインフラ」として扱う</strong>
+                    <p class="text-slate-700 mt-1.5 pl-7 leading-relaxed">
+                        合理的配慮や相談接続を特別な施しとは捉えず、法と専門職倫理に基づく当然の営みとして行います。
+                    </p>
+                </div>
+                <div class="bg-white p-4 sm:p-5 rounded-xl border border-teal-200 shadow-xs">
+                    <span class="inline-block bg-teal-700 text-white font-bold px-2 py-0.5 rounded text-xs mr-2">4</span>
+                    <strong class="text-slate-900 text-sm sm:text-base">「一律の平等」ではなく「個別の障壁除去」を行う</strong>
+                    <p class="text-slate-700 mt-1.5 pl-7 leading-relaxed">
+                        全員に同じ形を強いるのではなく、何が参加や安心を阻んでいるかを確かめ、保護者・園内チーム・医療・福祉・教育と連携して調整します。
+                    </p>
+                </div>
+                <div class="bg-white p-4 sm:p-5 rounded-xl border border-teal-200 shadow-xs">
+                    <span class="inline-block bg-teal-700 text-white font-bold px-2 py-0.5 rounded text-xs mr-2">5</span>
+                    <strong class="text-slate-900 text-sm sm:text-base">言葉の射程を自覚し続ける</strong>
+                    <p class="text-slate-700 mt-1.5 pl-7 leading-relaxed">
+                        「悪気はなかった」という自分の意図だけでなく、立場の非対称性の中でその言葉がどう届き、誰の相談や尊厳を傷つけるかを常に点検します。
+                    </p>
+                </div>
+            </div>
+        </section>
+
+        <hr class="border-slate-200 my-12">
+
+        <!-- 確認テスト ＆ 出席・提出フォーム -->
+        <section class="bg-white border border-slate-200 rounded-2xl shadow-md p-6 sm:p-8">
+            <h2 class="text-xl font-bold text-slate-900 mb-3 flex items-center">
+                <span class="bg-teal-600 text-white text-xs px-2.5 py-1 rounded-md mr-3">課題提出</span>
+                💡 確認テスト（全5問） ＆ 出席・提出フォーム
+            </h2>
+            <p class="text-xs sm:text-sm text-slate-600 mb-6">
+                テキストの内容が理解できているか、次の4択問題で確かめてみましょう。
+            </p>
+
+            <form id="lecture_form" onsubmit="submitForm(event)" class="space-y-6">
+                
+                <!-- 第1問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第1問：「冷蔵庫マザー」と現代のラベル付け
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        かつての「冷蔵庫マザー」論と、現代の「毒親」言説・能力ラベル付けに共通する問題点として、最も適切なものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q1" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① 複数の環境要因や支援不足を考慮しすぎて、結論が出せないこと。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q1" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 複雑な要因が絡み合う困難や特性を、親の人格欠陥や本人の単一のラベルに回収してしまうこと。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q1" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 子どもの発達特性を医療や福祉の専門機関に相談させようとすること。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q1" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ 保護者の疲労やストレスを、周囲の協力や制度の問題として捉え直すこと。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 第2問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第2問：学術的・因果的な誤り
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        「支援や合理的配慮がなくても多数派に合わせて活動させるべきだ」という主張の因果的な問題点として、最も適切なものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q2" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① 参加を阻む環境側の障壁（感覚過敏・不安・疲労など）の検討を省略していること。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q2" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 支援や配慮をすると、多数派の子どもの学力が必ず大幅に低下することが実証されていること。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q2" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 保護者の疲弊は常に子どもの特性より先に起こり、逆因果は存在しないこと。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q2" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ 不登校や発達特性は本人の気合だけで完全に解消するため、環境調整は不要であること。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 第3問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第3問：法制度と「合理的配慮」
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        発達障害者支援法・障害者差別解消法・教育機会確保法を踏まえた説明として、最も適切なものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q3" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① 発達特性や不登校の子どもへの支援は、現場の善意やボランティア精神のみに委ねられている。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q3" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 合理的配慮の義務がある以上、すべての学校行事の期間や内容は常に一律に短縮しなければならない。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q3" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 支援や合理的配慮は国・自治体の法的責務であり、一律に排除するのではなく、それぞれの障壁に応じた対応を個別に検討することが求められる。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q3" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ 教育機会確保法は、不登校の児童生徒に休養を認めず、必ず毎日登校させることを義務づけている。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 第4問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第4問：「お笑いキャラ」という発言と尊厳
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        「ポンコツの子はお笑いキャラとして生きていく道がある」という発言をめぐる尊厳の問題として、最も適切なものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q4" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① 発言者に「劣っている」という意図がなければ、相手がどう受け止めても問題にはならない。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q4" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 本人が自らの特性をユーモアとして選ぶことと、周囲の大人が先回りして役割を決めることは本質的に異なる。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q4" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 子どもに「お笑いキャラ」という役割を与えることは、多様な可能性を広げるため常に望ましい。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q4" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ 議員と職員・子どもの間には力の非対称性が存在しないため、発言の社会的影響を考える必要はない。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 第5問 -->
+                <div class="bg-slate-50 p-4 rounded-xl border border-slate-200">
+                    <p class="font-bold text-slate-800 text-sm sm:text-base mb-1">
+                        第5問：保育者としてあるべき態度
+                    </p>
+                    <p class="text-slate-700 text-xs sm:text-sm mb-3">
+                        保育・教育現場における支援者の態度として、適切でないものはどれか。
+                    </p>
+                    <div class="space-y-3 text-sm sm:text-base">
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q5" value="1" required class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">① 困難の背景を「親のせい」と決めつけず、環境や支援資源の不足を含めて構造的に見る。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q5" value="2" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">② 支援や合理的配慮を「特別扱いの施し」ではなく、誰もが学び生きるための権利・インフラとして位置づける。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q5" value="3" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">③ 全員に同じ活動を一律に提供することだけを平等とみなし、個別の障壁除去の検討を行わない。</span>
+                        </label>
+                        <label class="flex items-start space-x-3 cursor-pointer">
+                            <input type="radio" name="q5" value="4" class="w-4 h-4 mt-1 text-teal-600 focus:ring-teal-500">
+                            <span class="text-slate-700">④ 自分の言葉が、立場の非対称性の中で当事者や家族にどう届くかを常に点検する。</span>
+                        </label>
+                    </div>
+                </div>
+
+                <!-- 学籍番号 & 氏名入力 -->
+                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                    <div>
+                        <label for="student_id" class="block text-sm font-bold text-slate-700 mb-2">学籍番号</label>
+                        <input type="text" id="student_id" required placeholder="例: 13（半角数字）" 
+                               class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none text-slate-800">
+                    </div>
+                    <div>
+                        <label for="student_name" class="block text-sm font-bold text-slate-700 mb-2">氏 名</label>
+                        <input type="text" id="student_name" required placeholder="例: 四国 太郎" 
+                               class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none text-slate-800">
+                    </div>
+                </div>
+
+                <!-- 質問・感想 -->
+                <div>
+                    <label for="student_feedback" class="block text-sm font-bold text-slate-700 mb-2">本日の講義の感想・ラベル付けや合理的配慮についての考察（任意）</label>
+                    <textarea id="student_feedback" rows="4" placeholder="今回の内容（「冷蔵庫マザー」と現代のラベル付け、生物心理社会モデルと逆因果・交絡、法制度上の責務と合理的配慮、役割の付与と尊厳、保育者の5つの態度など）について、学んだことや感想を自由に入力してください。"
+                              class="w-full px-4 py-2 border border-slate-300 rounded-lg focus:ring-2 focus:ring-teal-500 focus:border-teal-500 outline-none text-slate-800 text-sm sm:text-base"></textarea>
+                </div>
+
+                <!-- 送信ボタン -->
+                <div class="pt-2">
+                    <button type="submit" id="submit_btn" 
+                            class="w-full sm:w-auto bg-teal-700 hover:bg-teal-800 text-white font-bold px-8 py-3 rounded-xl transition-all shadow-md hover:shadow-lg cursor-pointer text-sm sm:text-base">
+                        すべての内容を理解し、芝崎先生へ送信する
+                    </button>
+                </div>
+            </form>
+
+            <!-- 送信後に表示される正誤・解説フィードバック -->
+            <div id="quiz_result" class="hidden mt-8 pt-6 border-t border-slate-200 space-y-4"></div>
+        </section>
+
+    </main>
+
+    <!-- フッター -->
+    <footer class="bg-slate-900 text-slate-400 text-center py-8 text-xs border-t border-slate-800 mt-20">
+        <p>&copy; 2026 四国大学 子ども家庭支援の心理学 講義ポータル All Rights Reserved.</p>
+    </footer>
+
+    <!-- Formspree 送信ロジック（全5問自動採点・送信後解説表示対応） -->
+    <script>
+        function submitForm(event) {
+            event.preventDefault();
+
+            const studentId = document.getElementById("student_id").value.trim();
+            const studentName = document.getElementById("student_name").value.trim();
+            const feedback = document.getElementById("student_feedback").value.trim() || "特になし";
+            const btn = document.getElementById("submit_btn");
+
+            const circled = { "1": "①", "2": "②", "3": "③", "4": "④" };
+
+            // 正解キー・解説定義（全5問：② → ① → ③ → ② → ③）
+            const quizMeta = {
+                q1: {
+                    correct: "2",
+                    explanation: "神経発達、気質、環境、制度などが絡み合う現象を「親の性格」「ポンコツ」といった単一のラベルに押し込める点が共通の誤りです。"
+                },
+                q2: {
+                    correct: "1",
+                    explanation: "参加しにくい理由や環境側の障壁を検証せずに切り捨てることは、原因分析を飛ばした短絡であり、二次的な困難を招きやすくなります。"
+                },
+                q3: {
+                    correct: "3",
+                    explanation: "支援は善意ではなく法制度上の責務です。具体的な行事のやり方は別途検討しつつも、「支援はいらない」と個別検討のプロセスを閉じることは法と整合しません。"
+                },
+                q4: {
+                    correct: "2",
+                    explanation: "「その子らしく生きてよい」ことと「大人がその子の生き方を決めてよい」ことは正反対であり、言葉の意味は話し手の意図だけで決まりません。"
+                },
+                q5: {
+                    correct: "3",
+                    explanation: "一律の対応が常に適切な配慮とは限りません。一人ひとりの障壁を確かめ、チームで個別調整を行うことが保育者に求められます。"
+                }
+            };
+
+            const totalQuestions = 5;
+            let scoreCount = 0;
+            const answers = {};
+            const resultItems = [];
+
+            for (let i = 1; i <= totalQuestions; i++) {
+                const key = `q${i}`;
+                const selected = document.querySelector(`input[name="${key}"]:checked`);
+                const val = selected ? selected.value : "";
+                const isCorrect = val === quizMeta[key].correct;
+                answers[`問${i}解答`] = circled[val] || val;
+                if (isCorrect) scoreCount++;
+
+                resultItems.push({
+                    num: i,
+                    val: circled[val] || val,
+                    correct: circled[quizMeta[key].correct],
+                    isCorrect,
+                    explanation: quizMeta[key].explanation
+                });
+            }
+
+            const scoreRate = Math.floor((scoreCount / totalQuestions) * 100) + "%";
+            const subjectLabel = document.getElementById("subject_label").innerText;
+            const lectureTitle = document.title;
+
+            const payloadData = {
+                "科目区分": subjectLabel,
+                "講義回": lectureTitle,
+                "学籍番号": studentId,
+                "氏名": studentName,
+                "クイズ得点率": scoreRate,
+                ...answers,
+                "学生からの質問・感想": feedback
+            };
+
+            const FORMSPREE_ID = "xjgqbqnl"; 
+
+            btn.disabled = true;
+            btn.innerText = "送信中...";
+
+            fetch(`https://formspree.io/f/${FORMSPREE_ID}`, {
+                method: "POST",
+                headers: {
+                    "Accept": "application/json",
+                    "Content-Type": "application/json"
+                },
+                body: JSON.stringify(payloadData)
+            })
+            .then(response => {
+                if (response.ok) {
+                    alert(`正常に記録されました（学籍番号: ${studentId}、正解数: ${scoreCount}/${totalQuestions}問、得点率: ${scoreRate}）。第3回受講完了として受領しました。`);
+                    btn.innerText = "送信完了";
+
+                    const resultBox = document.getElementById("quiz_result");
+                    resultBox.innerHTML = `
+                        <h3 class="text-base sm:text-lg font-bold text-slate-900">採点結果と解説（${scoreCount} / ${totalQuestions}問正解・${scoreRate}）</h3>
+                        <div class="space-y-3 text-xs sm:text-sm text-justified">
+                            ${resultItems.map(item => `
+                                <div class="p-4 rounded-xl border ${item.isCorrect ? 'bg-teal-50 border-teal-200' : 'bg-rose-50 border-rose-200'}">
+                                    <p class="font-bold ${item.isCorrect ? 'text-teal-900' : 'text-rose-900'} mb-1">
+                                        第${item.num}問：${item.isCorrect ? '正解！' : `不正解（あなたの解答: ${item.val} ／ 正解: ${item.correct}）`}
+                                    </p>
+                                    <p class="text-slate-700 leading-relaxed">${item.explanation}</p>
+                                </div>
+                            `).join('')}
+                        </div>
+                    `;
+                    resultBox.classList.remove("hidden");
+                } else {
+                    throw new Error("APIエラー");
+                }
+            })
+            .catch(error => {
+                console.error("Submission Error:", error);
+                alert("送信に失敗しました。時間をおいて再度送信ボタンを押してください。");
+                btn.disabled = false;
+                btn.innerText = "すべての内容を理解し、芝崎先生へ送信する";
+            });
+        }
+    </script>
+</body>
+</html>
